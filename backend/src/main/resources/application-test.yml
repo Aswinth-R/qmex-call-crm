@@ -1,0 +1,25 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:crm_test_db;DB_CLOSE_DELAY=-1;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: ""
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: false
+
+app:
+  jwt:
+    secret: test-only-jwt-secret-key-at-least-32-characters-long
+    expiration-ms: 3600000
+  cors:
+    allowed-origins: "*"
+  google-sheets:
+    mock-delay-ms: 100
+    mock-mode: true
+
+firebase:
+  project-id: callingcrm-9c9fd
+  web-api-key: ${FIREBASE_WEB_API_KEY:}
+  credentials-file: ""

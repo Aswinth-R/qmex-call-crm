@@ -26,6 +26,6 @@ scratch/
 .vscode/
 .idea/
 .claude/
-main
+/main
 .DS_Store
 Thumbs.db
