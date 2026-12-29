@@ -1,0 +1,31 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+service-account*.json
+firebase-credentials*.json
+firebase-service-account*.json
+
+# Build, Dependencies & Binaries
+node_modules/
+target/
+.expo/
+dist/
+web-build/
+*.apk
+*.aab
+*.ipa
+*.log
+hs_err_*.log
+backend/hs_err_*.log
+
+# Local Scratch, IDE & OS
+scratch/
+.vscode/
+.idea/
+.claude/
+main
+.DS_Store
+Thumbs.db
